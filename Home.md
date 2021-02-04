@@ -27,15 +27,19 @@ Frontend:
 ‘/’
 ‘/’
 Backend:
+
 /api/session
 POST /api/session - login
 DELETE /api/session - logout
 GET /api/session - restore session user
- /api/users
+ 
+/api/users
 POST /api/users - sign up
+
 /api/journals
 GET /api/journals - Get all user journals
 POST /api/journals - Create journal
+
 /api/journals/pages
 GET /api/journals/pages - get all journal pages
 POST /api/journals/pages - add page to journal
