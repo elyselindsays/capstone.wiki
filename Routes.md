@@ -1,7 +1,7 @@
 ### Frontend Routes
 * `/` - Desktop (either logged in or logged out)
-* `/:journalId` - Open selected Journal
-* `/:journalId/:pageId` - Turn to selected Page
+* `/journals/:journalId` - Open selected Journal
+* `/journals/:journalId/:pageId` - Turn to selected Page
 
 
 ### Backend Routes
